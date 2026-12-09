@@ -1,62 +1,52 @@
 
-# =========================
-# Telegram
-# =========================
-DOMAIN-SUFFIX,telegram.org
-DOMAIN-SUFFIX,telegram.me
-DOMAIN-SUFFIX,telegram.dog
-DOMAIN-SUFFIX,t.me
-DOMAIN-SUFFIX,telegra.ph
-DOMAIN-SUFFIX,telesco.pe
+# =====================================
+# Docker
+# =====================================
 
-# =========================
-# Docker Core
-# =========================
 DOMAIN-SUFFIX,docker.com
 DOMAIN-SUFFIX,docker.io
-
-# =========================
-# Docker CDN / Storage
-# =========================
 DOMAIN-SUFFIX,production.cloudflare.docker.com
 DOMAIN-SUFFIX,docker-images-prod.r2.cloudflarestorage.com
 DOMAIN-SUFFIX,docker-pinata-support.s3.amazonaws.com
 
-# =========================
-# Docker Desktop / Telemetry
-# =========================
+# Docker Desktop / Auth / Telemetry
 DOMAIN-SUFFIX,cdn.auth0.com
 DOMAIN-SUFFIX,notify.bugsnag.com
 DOMAIN-SUFFIX,sessions.bugsnag.com
 
-# =========================
+# =====================================
 # Yahoo
-# =========================
+# =====================================
+
 DOMAIN-SUFFIX,yahoo.com
 DOMAIN-SUFFIX,yimg.com
 DOMAIN-SUFFIX,oath.com
 DOMAIN-SUFFIX,yahoodns.net
 
-# 原有 Yahoo 特殊域名
-DOMAIN-SUFFIX,me-ycpi-cf-www.g06.yahoodns.net
+# =====================================
+# GitHub
+# =====================================
 
-# =========================
-# Google / Fonts
-# =========================
-DOMAIN-SUFFIX,google.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,gstatic.com
-DOMAIN-SUFFIX,googleusercontent.com
-DOMAIN-SUFFIX,googlevideo.com
-DOMAIN-SUFFIX,fonts.googleapis.com
-DOMAIN-SUFFIX,fonts.gstatic.com
+# GitHub 主站及 API
+DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubusercontent.com
+DOMAIN-SUFFIX,githubassets.com
+DOMAIN-SUFFIX,github.io
 
-# =========================
-# Firebase / FCM
-# =========================
-DOMAIN-SUFFIX,fcmtoken.googleapis.com
-DOMAIN-SUFFIX,fcm.googleapis.com
-DOMAIN-SUFFIX,firebase.googleapis.com
-DOMAIN-SUFFIX,firebaseinstallations.googleapis.com
-DOMAIN-SUFFIX,gcm-http.googleapis.com
-DOMAIN-SUFFIX,provisioning.googleapis.com
+# GitHub 下载、仓库及发布资源
+DOMAIN-SUFFIX,codeload.github.com
+DOMAIN-SUFFIX,objects.githubusercontent.com
+DOMAIN-SUFFIX,github-releases.githubusercontent.com
+DOMAIN-SUFFIX,github-registry-files.githubusercontent.com
+DOMAIN-SUFFIX,release-assets.githubusercontent.com
+DOMAIN-SUFFIX,raw.githubusercontent.com
+
+# GitHub Actions
+DOMAIN-SUFFIX,actions.githubusercontent.com
+DOMAIN-SUFFIX,githubapp.com
+DOMAIN-SUFFIX,githubcopilot.com
+
+# GitHub Packages / Container Registry
+DOMAIN-SUFFIX,ghcr.io
+DOMAIN-SUFFIX,pkg.github.com
+DOMAIN-SUFFIX,pkg-containers.githubusercontent.com
