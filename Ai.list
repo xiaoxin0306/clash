@@ -1,14 +1,14 @@
 
-# =====================================
-# AI Proxy List
-# OpenAI / Claude / Gemini / Copilot
-# Grok / Perplexity / Meta / Groq
-# Dify / Genspark / Manus / Skywork
-# =====================================
+# ==================================================
+# Overseas AI Proxy List
+# 海外 AI 平台代理规则
+# ==================================================
 
-# =====================================
-# 1. OpenAI / ChatGPT
-# =====================================
+
+# ==================================================
+# 01. OpenAI / ChatGPT / Codex
+# ==================================================
+
 DOMAIN-SUFFIX,openai.com
 DOMAIN-SUFFIX,chatgpt.com
 DOMAIN-SUFFIX,oaistatic.com
@@ -16,47 +16,56 @@ DOMAIN-SUFFIX,oaiusercontent.com
 DOMAIN-SUFFIX,oaistatsig.com
 DOMAIN-SUFFIX,openaimerge.com
 
-# OpenAI Login / Authentication
-DOMAIN,auth0.openai.com
 DOMAIN-SUFFIX,auth.openai.com
 DOMAIN-SUFFIX,workos.com
+DOMAIN-SUFFIX,workoscdn.com
+DOMAIN-SUFFIX,ct.sendgrid.net
 
-# OpenAI API / Challenge / Telemetry
-DOMAIN-SUFFIX,statsigapi.net
-DOMAIN-SUFFIX,featuregates.org
-DOMAIN-SUFFIX,intercom.io
-DOMAIN-SUFFIX,intercomcdn.com
-DOMAIN-SUFFIX,arkoselabs.com
-DOMAIN,challenges.cloudflare.com
-DOMAIN,js.stripe.com
+DOMAIN,auth0.openai.com
+DOMAIN,cdn.platform.openai.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,frontend-apps-multi-region.workos.com
+DOMAIN,setup.auth.openai.com
+DOMAIN,setup.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,workos.imgix.net
+DOMAIN,desktop.chat.openai.com
+DOMAIN,ios.chat.openai.com
+DOMAIN,android.chat.openai.com
+DOMAIN,ws.chatgpt.com
+DOMAIN,tcr9i.chatgpt.com
 DOMAIN,js.intercomcdn.com
+DOMAIN,js.stripe.com
 DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN,o207216.ingest.sentry.io
 DOMAIN,o33249.ingest.sentry.io
 
-# OpenAI Upload / WebSocket
-DOMAIN,files.oaiusercontent.com
-DOMAIN,ws.chatgpt.com
 
-# =====================================
-# 2. Claude / Anthropic
-# =====================================
+# ==================================================
+# 02. Anthropic / Claude / Claude Code
+# ==================================================
+
 DOMAIN-SUFFIX,anthropic.com
 DOMAIN-SUFFIX,claude.ai
 DOMAIN-SUFFIX,claude.com
 DOMAIN-SUFFIX,claudeusercontent.com
 
-DOMAIN-SUFFIX,platform.claude.com
 DOMAIN,api.anthropic.com
 DOMAIN,statsig.anthropic.com
 DOMAIN,a-api.anthropic.com
 DOMAIN,a-cdn.anthropic.com
 DOMAIN,mcp-proxy.anthropic.com
 DOMAIN,bridge.claudeusercontent.com
+DOMAIN,platform.claude.com
+DOMAIN,console.anthropic.com
 
-# =====================================
-# 3. Gemini / Google AI
-# =====================================
+
+# ==================================================
+# 03. Google Gemini / AI Studio
+# ==================================================
+
 DOMAIN,gemini.google.com
 DOMAIN,bard.google.com
 DOMAIN,makersuite.google.com
@@ -64,66 +73,149 @@ DOMAIN,aistudio.google.com
 DOMAIN,ai.google.dev
 DOMAIN,generativelanguage.googleapis.com
 
+# Google AI 相关资源（范围较广）
 DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,googleapis.cn
 DOMAIN-SUFFIX,gstatic.com
-DOMAIN,accounts.google.com
 
-# =====================================
-# 4. Microsoft Copilot
-# =====================================
+
+# ==================================================
+# 04. Microsoft Copilot
+# ==================================================
+
 DOMAIN,copilot.microsoft.com
 DOMAIN-SUFFIX,bing.com
 DOMAIN-SUFFIX,githubcopilot.com
 
-# =====================================
-# 5. Grok / xAI
-# =====================================
+
+# ==================================================
+# 05. Grok / xAI
+# ==================================================
+
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,grokusercontent.com
 DOMAIN-SUFFIX,x.ai
 DOMAIN-SUFFIX,x.com
 
-# =====================================
-# 6. Perplexity
-# =====================================
+
+# ==================================================
+# 06. Perplexity
+# ==================================================
+
 DOMAIN-SUFFIX,perplexity.ai
 
-# =====================================
-# 7. Meta AI
-# =====================================
+
+# ==================================================
+# 07. You.com / Poe / Character AI
+# ==================================================
+
+DOMAIN-SUFFIX,you.com
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,character.ai
+
+
+# ==================================================
+# 08. Hugging Face / AI Model Hub
+# ==================================================
+
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,huggingface.tech
+DOMAIN-SUFFIX,hf.co
+
+
+# ==================================================
+# 09. OpenRouter / AI API
+# ==================================================
+
+DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,replicate.com
+DOMAIN-SUFFIX,exa.ai
+DOMAIN-SUFFIX,tavily.com
+
+
+# ==================================================
+# 10. Groq / Cohere / Mistral / AI21
+# ==================================================
+
+DOMAIN-SUFFIX,groq.com
+DOMAIN-SUFFIX,cohere.com
+DOMAIN-SUFFIX,mistral.ai
+DOMAIN-SUFFIX,ai21.com
+DOMAIN-SUFFIX,together.ai
+DOMAIN-SUFFIX,fireworks.ai
+
+
+# ==================================================
+# 11. Meta AI
+# ==================================================
+
 DOMAIN-SUFFIX,meta.ai
 DOMAIN-SUFFIX,metademolab.com
 
-# =====================================
-# 8. Groq
-# =====================================
-DOMAIN-SUFFIX,groq.com
 
-# =====================================
-# 9. Dify
-# =====================================
+# ==================================================
+# 12. Midjourney / AI Image
+# ==================================================
+
+DOMAIN-SUFFIX,midjourney.com
+DOMAIN-SUFFIX,ideogram.ai
+DOMAIN-SUFFIX,stability.ai
+DOMAIN-SUFFIX,leonardo.ai
+
+
+# ==================================================
+# 13. AI Video Generation
+# ==================================================
+
+DOMAIN-SUFFIX,runwayml.com
+DOMAIN-SUFFIX,luma.ai
+DOMAIN-SUFFIX,pika.art
+
+
+# ==================================================
+# 14. AI Voice / Audio
+# ==================================================
+
+DOMAIN-SUFFIX,elevenlabs.io
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,udio.com
+
+
+# ==================================================
+# 15. AI Coding / Developer Tools
+# ==================================================
+
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,anysphere.com
+DOMAIN-SUFFIX,windsurf.com
+DOMAIN-SUFFIX,replit.com
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,v0.dev
+DOMAIN-SUFFIX,bolt.new
+DOMAIN-SUFFIX,lovable.dev
+
+
+# ==================================================
+# 16. AI Assistant / Productivity
+# ==================================================
+
+DOMAIN-SUFFIX,manus.im
+DOMAIN-SUFFIX,genspark.ai
+DOMAIN-SUFFIX,skywork.ai
 DOMAIN-SUFFIX,difyai.com
 
-# =====================================
-# 10. Genspark
-# =====================================
-DOMAIN-SUFFIX,genspark.ai
 
-# =====================================
-# 11. Manus
-# =====================================
-DOMAIN-SUFFIX,manus.im
+# ==================================================
+# 17. DeepL / AI Translation
+# ==================================================
 
-# =====================================
-# 12. Skywork
-# =====================================
-DOMAIN-SUFFIX,skywork.ai
+DOMAIN-SUFFIX,deepl.com
 
-# =====================================
-# 13. 其他原有域名
-# 暂时保留，建议按实际连接日志确认
-# =====================================
+
+# ==================================================
+# 18. 原配置保留的其他域名
+# 请按实际使用情况决定是否保留
+# ==================================================
+
 DOMAIN-SUFFIX,circumlunar.space
 DOMAIN-SUFFIX,vulpes.one
 DOMAIN-SUFFIX,mozz.us
