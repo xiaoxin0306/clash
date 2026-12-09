@@ -1,0 +1,131 @@
+
+# =====================================
+# AI Proxy List
+# OpenAI / Claude / Gemini / Copilot
+# Grok / Perplexity / Meta / Groq
+# Dify / Genspark / Manus / Skywork
+# =====================================
+
+# =====================================
+# 1. OpenAI / ChatGPT
+# =====================================
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,chatgpt.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,openaimerge.com
+
+# OpenAI Login / Authentication
+DOMAIN,auth0.openai.com
+DOMAIN-SUFFIX,auth.openai.com
+DOMAIN-SUFFIX,workos.com
+
+# OpenAI API / Challenge / Telemetry
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN-SUFFIX,featuregates.org
+DOMAIN-SUFFIX,intercom.io
+DOMAIN-SUFFIX,intercomcdn.com
+DOMAIN-SUFFIX,arkoselabs.com
+DOMAIN,challenges.cloudflare.com
+DOMAIN,js.stripe.com
+DOMAIN,js.intercomcdn.com
+DOMAIN,rum.browser-intake-datadoghq.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+
+# OpenAI Upload / WebSocket
+DOMAIN,files.oaiusercontent.com
+DOMAIN,ws.chatgpt.com
+
+# =====================================
+# 2. Claude / Anthropic
+# =====================================
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+
+DOMAIN-SUFFIX,platform.claude.com
+DOMAIN,api.anthropic.com
+DOMAIN,statsig.anthropic.com
+DOMAIN,a-api.anthropic.com
+DOMAIN,a-cdn.anthropic.com
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,bridge.claudeusercontent.com
+
+# =====================================
+# 3. Gemini / Google AI
+# =====================================
+DOMAIN,gemini.google.com
+DOMAIN,bard.google.com
+DOMAIN,makersuite.google.com
+DOMAIN,aistudio.google.com
+DOMAIN,ai.google.dev
+DOMAIN,generativelanguage.googleapis.com
+
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,googleapis.cn
+DOMAIN-SUFFIX,gstatic.com
+DOMAIN,accounts.google.com
+
+# =====================================
+# 4. Microsoft Copilot
+# =====================================
+DOMAIN,copilot.microsoft.com
+DOMAIN-SUFFIX,bing.com
+DOMAIN-SUFFIX,githubcopilot.com
+
+# =====================================
+# 5. Grok / xAI
+# =====================================
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,x.ai
+DOMAIN-SUFFIX,x.com
+
+# =====================================
+# 6. Perplexity
+# =====================================
+DOMAIN-SUFFIX,perplexity.ai
+
+# =====================================
+# 7. Meta AI
+# =====================================
+DOMAIN-SUFFIX,meta.ai
+DOMAIN-SUFFIX,metademolab.com
+
+# =====================================
+# 8. Groq
+# =====================================
+DOMAIN-SUFFIX,groq.com
+
+# =====================================
+# 9. Dify
+# =====================================
+DOMAIN-SUFFIX,difyai.com
+
+# =====================================
+# 10. Genspark
+# =====================================
+DOMAIN-SUFFIX,genspark.ai
+
+# =====================================
+# 11. Manus
+# =====================================
+DOMAIN-SUFFIX,manus.im
+
+# =====================================
+# 12. Skywork
+# =====================================
+DOMAIN-SUFFIX,skywork.ai
+
+# =====================================
+# 13. 其他原有域名
+# 暂时保留，建议按实际连接日志确认
+# =====================================
+DOMAIN-SUFFIX,circumlunar.space
+DOMAIN-SUFFIX,vulpes.one
+DOMAIN-SUFFIX,mozz.us
+DOMAIN-SUFFIX,conman.org
+DOMAIN-SUFFIX,bortzmeyer.org
